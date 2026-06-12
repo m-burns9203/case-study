@@ -1,0 +1,120 @@
+{
+  "_meta": {
+    "version": "0.1-prep",
+    "note": "Mock orders for the get_order_status tool. Reference order IDs in the demo (e.g., suggested-prompt chip 'Where is order PS-48201?')."
+  },
+  "orders": [
+    {
+      "order_id": "PS-48201",
+      "customer_email": "demo@example.com",
+      "status": "in_transit",
+      "placed_at": "2026-06-04",
+      "shipped_at": "2026-06-05",
+      "eta": "2026-06-12",
+      "carrier": "UPS",
+      "tracking_number": "1Z999AA10123456784",
+      "items": [
+        {"part_number": "PS11752778", "quantity": 1, "price_usd": 36.18}
+      ],
+      "subtotal_usd": 36.18,
+      "shipping_usd": 7.99,
+      "total_usd": 44.17
+    },
+    {
+      "order_id": "PS-48075",
+      "customer_email": "demo@example.com",
+      "status": "delivered",
+      "placed_at": "2026-05-21",
+      "shipped_at": "2026-05-22",
+      "eta": "2026-05-28",
+      "delivered_at": "2026-05-27",
+      "carrier": "FedEx",
+      "tracking_number": "794532110001",
+      "items": [
+        {"part_number": "PS11746240", "quantity": 1, "price_usd": 79.95},
+        {"part_number": "PS11743531", "quantity": 4, "price_usd": 8.49}
+      ],
+      "subtotal_usd": 113.91,
+      "shipping_usd": 0.00,
+      "total_usd": 113.91
+    },
+    {
+      "order_id": "PS-48555",
+      "customer_email": "demo@example.com",
+      "status": "processing",
+      "placed_at": "2026-06-10",
+      "eta": "2026-06-16",
+      "carrier": "UPS",
+      "tracking_number": null,
+      "items": [
+        {"part_number": "PS11722152", "quantity": 1, "price_usd": 138.95}
+      ],
+      "subtotal_usd": 138.95,
+      "shipping_usd": 7.99,
+      "total_usd": 146.94
+    },
+    {
+      "order_id": "PS-47990",
+      "customer_email": "demo@example.com",
+      "status": "delivered",
+      "placed_at": "2026-04-12",
+      "shipped_at": "2026-04-13",
+      "delivered_at": "2026-04-17",
+      "carrier": "USPS",
+      "tracking_number": "9400111899223345678901",
+      "items": [
+        {"part_number": "PS11722172", "quantity": 1, "price_usd": 49.95}
+      ],
+      "subtotal_usd": 49.95,
+      "shipping_usd": 5.99,
+      "total_usd": 55.94
+    },
+    {
+      "order_id": "PS-48499",
+      "customer_email": "demo@example.com",
+      "status": "in_transit",
+      "placed_at": "2026-06-07",
+      "shipped_at": "2026-06-08",
+      "eta": "2026-06-13",
+      "carrier": "UPS",
+      "tracking_number": "1Z999AA10987654321",
+      "items": [
+        {"part_number": "PS11757831", "quantity": 1, "price_usd": 134.89},
+        {"part_number": "PS11722098", "quantity": 1, "price_usd": 22.40}
+      ],
+      "subtotal_usd": 157.29,
+      "shipping_usd": 0.00,
+      "total_usd": 157.29
+    },
+    {
+      "order_id": "PS-48612",
+      "customer_email": "demo@example.com",
+      "status": "cancelled",
+      "placed_at": "2026-06-09",
+      "cancelled_at": "2026-06-09",
+      "cancel_reason": "customer requested",
+      "items": [
+        {"part_number": "PS11703834", "quantity": 1, "price_usd": 18.99}
+      ],
+      "subtotal_usd": 18.99,
+      "shipping_usd": 5.99,
+      "total_usd": 24.98,
+      "refund_status": "refunded"
+    },
+    {
+      "order_id": "PS-48010",
+      "customer_email": "demo@example.com",
+      "status": "delivered",
+      "placed_at": "2026-05-02",
+      "delivered_at": "2026-05-06",
+      "carrier": "FedEx",
+      "tracking_number": "794532110002",
+      "items": [
+        {"part_number": "PS11738201", "quantity": 1, "price_usd": 76.50}
+      ],
+      "subtotal_usd": 76.50,
+      "shipping_usd": 0.00,
+      "total_usd": 76.50
+    }
+  ]
+}

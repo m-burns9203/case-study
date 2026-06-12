@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build
+build/
+dist/
+.next/
+out/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Data layer artifacts (rebuilt from JSON sources)
+backend/data/parts.db
+backend/data/index.pkl
+
+# Local
+*.local

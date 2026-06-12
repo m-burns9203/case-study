@@ -1,0 +1,353 @@
+{
+  "_meta": {
+    "version": "0.1-prep",
+    "note": "Symptom guides embedded into the vector index alongside parts. Each guide maps symptom -> ordered likely causes -> diagnostic steps -> candidate part numbers. The agent should call diagnose_issue, then use search_parts/get_part_details to surface real parts for the cards UI."
+  },
+  "guides": [
+    {
+      "id": "fridge-ice-maker-not-working",
+      "appliance_type": "refrigerator",
+      "symptom": "ice maker not working",
+      "aliases": ["no ice", "ice maker stopped", "ice maker not making ice", "fridge not making ice"],
+      "safety_note": "Unplug the refrigerator before any inspection beyond the bail arm.",
+      "likely_causes": [
+        {
+          "cause": "Bail arm in the OFF (up) position",
+          "diagnostic_steps": ["Open the freezer and check the wire arm on the side of the ice maker.", "If it is up, push it down to ON."],
+          "candidate_parts": []
+        },
+        {
+          "cause": "Water supply shut off or kinked line",
+          "diagnostic_steps": ["Check that the saddle valve or shutoff behind the fridge is open.", "Pull the fridge out and inspect the water line for kinks."],
+          "candidate_parts": []
+        },
+        {
+          "cause": "Clogged or expired water filter",
+          "diagnostic_steps": ["Check the filter age (replace every 6 months).", "Try dispensing water; very slow flow suggests a clogged filter."],
+          "candidate_parts": ["PS11722172"]
+        },
+        {
+          "cause": "Failed water inlet valve",
+          "diagnostic_steps": ["With power off, check valve solenoid for continuity (about 200-500 ohms).", "Inspect for leaks at the valve body."],
+          "candidate_parts": ["PS11738201"]
+        },
+        {
+          "cause": "Failed ice maker optic boards (side-by-side models)",
+          "diagnostic_steps": ["Look at the receiver board on the freezer back wall — a steady-blinking LED indicates a failed pair."],
+          "candidate_parts": ["PS734935"]
+        },
+        {
+          "cause": "Failed ice maker assembly itself",
+          "diagnostic_steps": ["With supply confirmed, force a harvest cycle using the test points on the ice maker module (consult the wiring diagram).", "If the motor does not run, replace the assembly."],
+          "candidate_parts": ["PS11722152"]
+        }
+      ]
+    },
+    {
+      "id": "fridge-not-cooling",
+      "appliance_type": "refrigerator",
+      "symptom": "refrigerator not cooling",
+      "aliases": ["fridge warm", "refrigerator warm", "not cold", "fridge not cold"],
+      "safety_note": "Unplug the refrigerator before working on the compressor or evaporator area.",
+      "likely_causes": [
+        {
+          "cause": "Door not sealing (torn gasket or items blocking the door)",
+          "diagnostic_steps": ["Close the door on a dollar bill — it should resist being pulled out.", "Inspect the gasket for tears or deformation."],
+          "candidate_parts": ["PS2376301"]
+        },
+        {
+          "cause": "Evaporator fan motor failed",
+          "diagnostic_steps": ["Listen for the fan running when the door is closed (use the door-switch trick to simulate closing).", "If silent, replace the motor."],
+          "candidate_parts": ["PS11738778"]
+        },
+        {
+          "cause": "Defrost system failure causing ice-blocked evaporator",
+          "diagnostic_steps": ["Remove the freezer back panel. Heavy frost on coils indicates a defrost failure (thermostat, heater, or timer)."],
+          "candidate_parts": ["PS11738473"]
+        },
+        {
+          "cause": "Compressor start relay failed",
+          "diagnostic_steps": ["Pull the fridge out, remove the rear access panel. If the compressor is silent and the relay rattles when shaken, replace the relay."],
+          "candidate_parts": ["PS11722189"]
+        }
+      ]
+    },
+    {
+      "id": "fridge-freezer-cold-fridge-warm",
+      "appliance_type": "refrigerator",
+      "symptom": "freezer cold but refrigerator warm",
+      "aliases": ["freezer works fridge doesn't", "fridge warm freezer cold"],
+      "safety_note": "Unplug before removing panels.",
+      "likely_causes": [
+        {
+          "cause": "Evaporator fan motor failed (cold air not circulated to fridge)",
+          "diagnostic_steps": ["Listen for the fan. If silent or noisy, replace it."],
+          "candidate_parts": ["PS11738778"]
+        },
+        {
+          "cause": "Damper assembly stuck closed",
+          "diagnostic_steps": ["Locate the damper in the fresh-food compartment vent and verify it opens when cooling is called for."],
+          "candidate_parts": []
+        }
+      ]
+    },
+    {
+      "id": "fridge-leaking-water",
+      "appliance_type": "refrigerator",
+      "symptom": "refrigerator leaking water",
+      "aliases": ["water under fridge", "fridge dripping", "water on floor"],
+      "safety_note": "Shut off the water supply at the saddle valve before disassembly.",
+      "likely_causes": [
+        {
+          "cause": "Clogged defrost drain (water in bottom of freezer or pooling under crisper)",
+          "diagnostic_steps": ["Pour warm water down the drain hole at the back of the freezer floor.", "If it does not clear, the drain tube needs to be cleaned."],
+          "candidate_parts": []
+        },
+        {
+          "cause": "Water inlet valve leaking",
+          "diagnostic_steps": ["Pull the fridge out and inspect the rear valve for moisture."],
+          "candidate_parts": ["PS11738201"]
+        },
+        {
+          "cause": "Cracked water filter housing",
+          "diagnostic_steps": ["Inspect the filter housing for hairline cracks and the filter for proper seating."],
+          "candidate_parts": ["PS11722172"]
+        }
+      ]
+    },
+    {
+      "id": "fridge-loud-noise",
+      "appliance_type": "refrigerator",
+      "symptom": "refrigerator making loud noise",
+      "aliases": ["fridge loud", "fridge buzzing", "fridge clicking", "freezer noise"],
+      "safety_note": "Unplug before opening the back panel.",
+      "likely_causes": [
+        {
+          "cause": "Failing evaporator fan motor (squeal or grind from freezer)",
+          "diagnostic_steps": ["Open the freezer with the door switch held — if noise increases, the fan is the source."],
+          "candidate_parts": ["PS11738778"]
+        },
+        {
+          "cause": "Compressor start relay clicking on and off",
+          "diagnostic_steps": ["From the back, listen for repeated clicks every few minutes."],
+          "candidate_parts": ["PS11722189"]
+        }
+      ]
+    },
+    {
+      "id": "fridge-door-shelf-broken",
+      "appliance_type": "refrigerator",
+      "symptom": "broken door shelf",
+      "aliases": ["cracked door bin", "door bin broken", "shelf fell off door"],
+      "safety_note": "None.",
+      "likely_causes": [
+        {
+          "cause": "Door bin cracked or unsupported",
+          "diagnostic_steps": ["Identify the model number (sticker inside the fridge wall) and order the matching bin."],
+          "candidate_parts": ["PS11752778"]
+        }
+      ]
+    },
+    {
+      "id": "fridge-light-stays-on",
+      "appliance_type": "refrigerator",
+      "symptom": "refrigerator light won't turn off",
+      "aliases": ["interior light on", "fridge light always on"],
+      "safety_note": "Unplug before replacing the switch.",
+      "likely_causes": [
+        {
+          "cause": "Stuck door switch",
+          "diagnostic_steps": ["Press and release the door switch by hand. If the light stays on or stays off, the switch is failed."],
+          "candidate_parts": ["PS11703834"]
+        }
+      ]
+    },
+    {
+      "id": "dishwasher-not-draining",
+      "appliance_type": "dishwasher",
+      "symptom": "dishwasher not draining",
+      "aliases": ["standing water", "water at the bottom", "won't drain", "dishwasher full of water"],
+      "safety_note": "Shut off power at the breaker before reaching into the sump area.",
+      "likely_causes": [
+        {
+          "cause": "Clogged filter or sump",
+          "diagnostic_steps": ["Remove the bottom rack and twist out the cylindrical filter. Clean food debris from the filter and sump area."],
+          "candidate_parts": []
+        },
+        {
+          "cause": "Kinked or clogged drain hose / air gap",
+          "diagnostic_steps": ["Pull the dishwasher forward and check the drain hose for kinks.", "Clean the air gap on top of the sink."],
+          "candidate_parts": []
+        },
+        {
+          "cause": "Disposal knockout plug not removed (new install)",
+          "diagnostic_steps": ["If recently installed and connected to a disposal, confirm the knockout plug was removed from the disposal inlet."],
+          "candidate_parts": []
+        },
+        {
+          "cause": "Failed drain pump",
+          "diagnostic_steps": ["Listen during the drain cycle. A hum without flow indicates a seized pump impeller."],
+          "candidate_parts": ["PS11757831"]
+        }
+      ]
+    },
+    {
+      "id": "dishwasher-wont-start",
+      "appliance_type": "dishwasher",
+      "symptom": "dishwasher won't start",
+      "aliases": ["no power", "buttons don't work", "won't turn on", "control unresponsive"],
+      "safety_note": "Shut off power at the breaker before working on door components.",
+      "likely_causes": [
+        {
+          "cause": "Door not fully latched",
+          "diagnostic_steps": ["Open and firmly close the door. Listen for a positive click."],
+          "candidate_parts": ["PS11743427"]
+        },
+        {
+          "cause": "Stuck float switch (float in the up position)",
+          "diagnostic_steps": ["Check the float in the front-left of the tub — it should drop freely."],
+          "candidate_parts": ["PS11722211"]
+        },
+        {
+          "cause": "Failed control board",
+          "diagnostic_steps": ["With door latch and float ruled out and the breaker on, a fully unresponsive control panel points to the board."],
+          "candidate_parts": ["PS11756692"]
+        }
+      ]
+    },
+    {
+      "id": "dishwasher-not-cleaning",
+      "appliance_type": "dishwasher",
+      "symptom": "dishes not clean",
+      "aliases": ["dirty dishes", "poor wash", "food left on dishes", "spotty dishes"],
+      "safety_note": "None for inspection.",
+      "likely_causes": [
+        {
+          "cause": "Spray arms blocked or not spinning",
+          "diagnostic_steps": ["Remove and rinse the spray arms; verify they spin freely on their hubs.", "Check that tall items aren't blocking the upper arm."],
+          "candidate_parts": ["PS11770208", "PS11743201"]
+        },
+        {
+          "cause": "Filter clogged",
+          "diagnostic_steps": ["Twist out the filter and clean."],
+          "candidate_parts": []
+        },
+        {
+          "cause": "Water not heating",
+          "diagnostic_steps": ["Run a hot cycle and feel the door at the end — if cool, suspect the heating element or thermistor."],
+          "candidate_parts": ["PS11724019"]
+        },
+        {
+          "cause": "Detergent dispenser door not opening",
+          "diagnostic_steps": ["After a cycle, check whether detergent remains in the cup."],
+          "candidate_parts": ["PS11738632"]
+        }
+      ]
+    },
+    {
+      "id": "dishwasher-not-drying",
+      "appliance_type": "dishwasher",
+      "symptom": "dishes not drying",
+      "aliases": ["wet dishes", "no dry cycle", "dishes still wet"],
+      "safety_note": "None for inspection.",
+      "likely_causes": [
+        {
+          "cause": "Rinse aid empty",
+          "diagnostic_steps": ["Check the rinse-aid indicator and refill if low."],
+          "candidate_parts": []
+        },
+        {
+          "cause": "Heating element failed",
+          "diagnostic_steps": ["With power off, test the element for continuity (around 15-30 ohms)."],
+          "candidate_parts": ["PS11724019"]
+        },
+        {
+          "cause": "Heated-dry option not selected",
+          "diagnostic_steps": ["Confirm Heated Dry is enabled for the cycle."],
+          "candidate_parts": []
+        }
+      ]
+    },
+    {
+      "id": "dishwasher-leaking",
+      "appliance_type": "dishwasher",
+      "symptom": "dishwasher leaking",
+      "aliases": ["water on floor", "dishwasher leaks", "leak from bottom"],
+      "safety_note": "Shut off power at the breaker before disassembly.",
+      "likely_causes": [
+        {
+          "cause": "Door gasket worn or out of position",
+          "diagnostic_steps": ["Inspect the door seal for tears or deformation."],
+          "candidate_parts": []
+        },
+        {
+          "cause": "Overfilling due to stuck float switch",
+          "diagnostic_steps": ["Open the door mid-fill — water should not be above the heating element."],
+          "candidate_parts": ["PS11722211"]
+        },
+        {
+          "cause": "Drain pump seal failed",
+          "diagnostic_steps": ["Pull the dishwasher forward and inspect under the tub during a wash cycle."],
+          "candidate_parts": ["PS11757831"]
+        }
+      ]
+    },
+    {
+      "id": "dishwasher-rack-issues",
+      "appliance_type": "dishwasher",
+      "symptom": "rack falling or hard to slide",
+      "aliases": ["upper rack falling", "lower rack hard to slide", "rack derailed", "rack wheel broken"],
+      "safety_note": "None.",
+      "likely_causes": [
+        {
+          "cause": "Broken or missing rack wheel",
+          "diagnostic_steps": ["Inspect all four lower-rack wheels and replace any cracked or missing wheel."],
+          "candidate_parts": ["PS11743531"]
+        },
+        {
+          "cause": "Upper rack adjuster broken",
+          "diagnostic_steps": ["Look for cracked adjuster body on either side of the upper rack."],
+          "candidate_parts": ["PS11746240"]
+        },
+        {
+          "cause": "Missing stop clip",
+          "diagnostic_steps": ["Verify the stop clip is present at the end of the upper rail."],
+          "candidate_parts": ["PS11756150"]
+        }
+      ]
+    },
+    {
+      "id": "dishwasher-loud-noise",
+      "appliance_type": "dishwasher",
+      "symptom": "dishwasher loud during wash",
+      "aliases": ["grinding noise", "loud humming", "dishwasher loud"],
+      "safety_note": "Shut off power before reaching into the sump.",
+      "likely_causes": [
+        {
+          "cause": "Foreign object in the sump or chopper",
+          "diagnostic_steps": ["Remove the filter and inspect the sump for glass shards, pits, or seeds."],
+          "candidate_parts": []
+        },
+        {
+          "cause": "Failing wash motor or drain pump bearings",
+          "diagnostic_steps": ["Localize the noise during fill vs. wash vs. drain to identify which motor."],
+          "candidate_parts": ["PS11757831"]
+        }
+      ]
+    },
+    {
+      "id": "dishwasher-door-falls",
+      "appliance_type": "dishwasher",
+      "symptom": "dishwasher door drops too fast",
+      "aliases": ["heavy door", "door falls open", "door cable broken"],
+      "safety_note": "Shut off power before removing the kick plate.",
+      "likely_causes": [
+        {
+          "cause": "Broken or frayed door hinge cable",
+          "diagnostic_steps": ["Remove the lower kick plate and inspect the cables on each side."],
+          "candidate_parts": ["PS11722098"]
+        }
+      ]
+    }
+  ]
+}

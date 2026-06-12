@@ -1,0 +1,151 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --ps-primary: #0d6e6e;
+  --ps-primary-dark: #084c4c;
+  --ps-primary-light: #e6f4f4;
+  --ps-accent: #f5c518;
+  --ps-accent-dark: #d9a900;
+  --ps-bg: #f7f8fa;
+  --ps-surface: #ffffff;
+  --ps-text: #1a2730;
+  --ps-text-muted: #5b6b78;
+  --ps-border: #e1e6ec;
+  --ps-success: #16a34a;
+  --ps-danger: #dc2626;
+  --ps-warning: #f59e0b;
+  --ps-radius: 12px;
+  --ps-radius-sm: 8px;
+  --ps-shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --ps-shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.08),
+    0 5px 10px rgba(0, 0, 0, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html,
+body,
+#root,
+.App {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--ps-bg);
+  color: var(--ps-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* ---- Header ---- */
+
+.ps-header {
+  background: var(--ps-primary);
+  color: white;
+  box-shadow: var(--ps-shadow);
+  flex-shrink: 0;
+}
+
+.ps-header-inner {
+  max-width: 920px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+}
+
+.ps-wordmark {
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+
+.ps-wordmark-part {
+  color: white;
+}
+.ps-wordmark-select {
+  color: var(--ps-accent);
+}
+.ps-wordmark-assistant {
+  font-weight: 500;
+  opacity: 0.85;
+  font-size: 16px;
+  margin-left: 6px;
+}
+
+.ps-header-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ps-scope-pill {
+  background: rgba(255, 255, 255, 0.14);
+  color: white;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 9px;
+  border-radius: 999px;
+  text-transform: lowercase;
+  letter-spacing: 0.02em;
+}
+
+.ps-cart-button {
+  position: relative;
+  background: var(--ps-accent);
+  color: var(--ps-text);
+  border: none;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 7px 14px;
+  border-radius: var(--ps-radius-sm);
+  cursor: pointer;
+  margin-left: 6px;
+}
+
+.ps-cart-button:hover {
+  background: var(--ps-accent-dark);
+}
+
+.ps-cart-badge {
+  background: var(--ps-danger);
+  color: white;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  margin-left: 6px;
+  min-width: 18px;
+  display: inline-block;
+  text-align: center;
+}
+
+/* ---- Main ---- */
+
+.ps-main {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+
+/* utility */
+.ps-link {
+  color: var(--ps-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+.ps-link:hover {
+  text-decoration: underline;
+}
