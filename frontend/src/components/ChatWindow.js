@@ -42,7 +42,13 @@ function ChatWindow({ sessionId, onCartChange }) {
           setMessages((prev) => {
             const next = [...prev];
             const last = { ...next[next.length - 1] };
-            last.content = (last.content || "") + evt.text;
+            const prior = last.content || "";
+            // Separate consecutive text blocks (preamble before tools + final
+            // reply after tools) with a paragraph break so they don't run
+            // together as one sentence.
+            const sep =
+              prior && !/[\s\n]$/.test(prior) ? "\n\n" : "";
+            last.content = prior + sep + evt.text;
             next[next.length - 1] = last;
             return next;
           });
