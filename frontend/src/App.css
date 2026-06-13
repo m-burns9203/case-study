@@ -1,21 +1,22 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap");
 
+/* Palette sampled from partselect.com on 2026-06-13 via Chrome DevTools. */
 :root {
-  --ps-primary: #0d6e6e;
-  --ps-primary-dark: #084c4c;
-  --ps-primary-light: #e6f4f4;
-  --ps-accent: #f5c518;
-  --ps-accent-dark: #d9a900;
-  --ps-bg: #f7f8fa;
+  --ps-primary: #337778;
+  --ps-primary-dark: #245556;
+  --ps-primary-light: #e6efef;
+  --ps-accent: #f3c04c;
+  --ps-accent-dark: #d9a52f;
+  --ps-bg: #f2f2f2;
   --ps-surface: #ffffff;
-  --ps-text: #1a2730;
-  --ps-text-muted: #5b6b78;
-  --ps-border: #e1e6ec;
+  --ps-text: #121212;
+  --ps-text-muted: #5a5a5a;
+  --ps-border: #dddddd;
   --ps-success: #16a34a;
   --ps-danger: #dc2626;
   --ps-warning: #f59e0b;
-  --ps-radius: 12px;
-  --ps-radius-sm: 8px;
+  --ps-radius: 8px;
+  --ps-radius-sm: 6px;
   --ps-shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
   --ps-shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.08),
     0 5px 10px rgba(0, 0, 0, 0.05);
@@ -23,7 +24,7 @@
 
 * {
   box-sizing: border-box;
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: "Roboto", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 html,

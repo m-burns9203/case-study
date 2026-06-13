@@ -1,22 +1,25 @@
-# Branding notes — fill in during your 20-minute PartSelect site visit
+# Branding notes — sampled from partselect.com via Chrome DevTools (2026-06-13)
 
 Do NOT copy PartSelect's logo or any trademarked images. Build a similarly styled but distinct wordmark for "PartSelect Assistant".
 
-## Colors (sample from the live site with browser DevTools)
+## Colors (verified from the live site)
 
-- Primary teal: `#______` (header background on partselect.com)
-- Dark teal / hover: `#______`
-- Yellow accent: `#______` (call-to-action buttons)
-- Off-white / background: `#______`
-- Body text: `#______`
-- Muted text: `#______`
-- Border/divider: `#______`
+- Primary teal: `#337778` (nav links, brand accents)
+- Dark teal / hover: `#245556` (derived — ~80% of primary)
+- Yellow accent: `#f3c04c` (primary CTA buttons)
+- Yellow hover: `#d9a52f` (derived)
+- Background: `#ffffff`
+- Section background: `#f2f2f2`
+- Body text: `#121212`
+- Muted text: `#5a5a5a` (derived)
+- Border / divider: `#dddddd`
 
 ## Typography
 
-- Display / heading font: `_________________` (look at the header logo)
-- Body font: `_________________` (paragraph text)
-- Monospace (for part numbers): `Fira Code` or `JetBrains Mono` — your choice
+- Display / heading font: PartSelect uses `EGPRoboto` (licensed Roboto cut). Use plain `Roboto` from Google Fonts as the public fallback.
+- Body font: same — `Roboto` 400 weight.
+- Heading weight: `700`. Primary button weight: `600`.
+- Monospace (for part numbers): `JetBrains Mono` (kept from initial spec).
 
 ## Voice / tone (read 2–3 product pages and a help article)
 
